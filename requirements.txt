@@ -1,2 +1,1 @@
-Flask==2.3.2
-Werkzug==2.3.6
+Flask
